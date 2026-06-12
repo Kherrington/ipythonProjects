@@ -1,0 +1,7 @@
+[project]
+name = "ipythonprojects"
+version = "0.1.0"
+description = "iPython projects with CALM users"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
